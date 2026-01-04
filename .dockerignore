@@ -1,0 +1,82 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+.yarn/
+.npm/
+
+# Build outputs
+dist/
+build/
+.svelte-kit/
+.output/
+.vercel/
+.netlify/
+
+# Rust/Tauri build artifacts
+src-tauri/target/
+src-tauri/gen/
+src-tauri/WixTools/
+
+# Runtime data
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+*.avt
+
+# Android/iOS
+*.apk
+*.aab
+*.ipa
+.gradle/
+src-tauri/gen/android/
+src-tauri/gen/apple/
+
+# Version control
+.git/
+.github/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Release artifacts
+releases/
+*.tar.gz
+*.zip
+*.dmg
+*.msi
+*.exe
+*.AppImage
+
+# Environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.keystore
+
+# Cache
+.cache/
+.turbo/
+.tauri/
+.claude/
+
+# Misc
+*.bak
+*.backup
+prompting_guide.md
+architecture.md
